@@ -11,7 +11,7 @@ It covers connection setup, basic operations, data structures, Pub/Sub, transact
    ```bash
    git clone https://github.com/Ebikemeese/Redis.git
 
-2. ** IInstall dependencies **
+2. ** Install dependencies **
     ```bash
     npm install
 
