@@ -1,6 +1,6 @@
 # Redis Playground 🚀
 
-This repository demonstrates how to use **Redis** with Node.js.  
+This repository demonstrates how to use **Redis**.  
 It covers connection setup, basic operations, data structures, Pub/Sub, transactions, pipelining, and batch operations.
 
 ---
